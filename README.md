@@ -301,15 +301,20 @@ Built production-ready, responsive UI components and interactive web interfaces 
 ## ♟️ Play Chess With Me!
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400" alt="Chess Animation" />
+  <img src="chess_board.svg" width="420" alt="Live Chess Board — White to move" />
 </p>
 
-<p align="center">
-  <b>Challenge me to a game of chess — make your move by opening an issue!</b><br/>
-  <a href="https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A+move+e2e4&body=I+want+to+play+chess%21+My+move%3A+e2+to+e4">
-    <img src="https://img.shields.io/badge/♟️_Play_Chess_With_Me-Move_Now-58A6FF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+> 🎯 **White's turn** — pick a move below to challenge me!
+
+<details>
+<summary>📋 Click to see opening moves</summary>
+<br/>
+
+[e4](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20e2e4&body=My%20move%3A%20e2e4%20%E2%99%9F%EF%B8%8F) · [d4](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20d2d4&body=My%20move%3A%20d2d4%20%E2%99%9F%EF%B8%8F) · [Nf3](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20g1f3&body=My%20move%3A%20g1f3%20%E2%99%9F%EF%B8%8F) · [c4](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20c2c4&body=My%20move%3A%20c2c4%20%E2%99%9F%EF%B8%8F) · [Nc3](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20b1c3&body=My%20move%3A%20b1c3%20%E2%99%9F%EF%B8%8F) · [f4](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20f2f4&body=My%20move%3A%20f2f4%20%E2%99%9F%EF%B8%8F) · [b3](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20b2b3&body=My%20move%3A%20b2b3%20%E2%99%9F%EF%B8%8F) · [g3](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20move%20g2g3&body=My%20move%3A%20g2g3%20%E2%99%9F%EF%B8%8F)
+
+</details>
+
+> [🔄 Reset Board](https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A%20reset&body=Please%20reset%20the%20chess%20board.) &nbsp;|&nbsp; ♟️ Click any move above — a GitHub Action updates the board automatically!
 
 ---
 
