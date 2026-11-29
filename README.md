@@ -80,10 +80,7 @@ class ManishKumar:
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ManishKumar3371-sys&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" width="100%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ManishKumar3371-sys&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4&row=1&title=MultiLanguage,Commits,Repositories,PullRequest,Issues,Followers,Stars" width="80%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=ManishKumar3371-sys&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" />
 </p>
 
 ---
