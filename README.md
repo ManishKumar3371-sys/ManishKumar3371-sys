@@ -19,8 +19,11 @@
   <a href="mailto:kumarmanish99186161@gmail.com">
     <img src="https://img.shields.io/badge/Email-kumarmanish99186161%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://manish-portfolio-react-ten.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-manish--portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://personalised-cancer-treatment-ml.onrender.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio%20%2F%20Live%20Project-OncoPrecision%20CDRS-00C851?style=for-the-badge&logo=render&logoColor=white" />
+    <img src="https://img.shields.io/badge/Live%20Project-OncoPrecision%20CDRS-00C851?style=for-the-badge&logo=render&logoColor=white" />
   </a>
   <a href="#">
     <img src="https://img.shields.io/badge/Location-Pune%2C%20Maharashtra%20🇮🇳-FF6B35?style=for-the-badge&logo=googlemaps&logoColor=white" />
@@ -290,6 +293,7 @@ Built production-ready, responsive UI components and interactive web interfaces 
 📌 Security Research:       CVSS v3.1 · OWASP Top 10 · JWT · HTTP Header Auditing
 📌 Internship Experience:  2 companies — Fusion Loop Solution · Coding Savvy
 📌 University:             SPPU B.E. Computer Engineering (2023 – 2027)
+📌 Portfolio:              manish-portfolio-react-ten.vercel.app
 📌 Contact:                kumarmanish99186161@gmail.com
 📌 LinkedIn:               linkedin.com/in/manish-kumar3371
 📌 Available For:          Internships · Open Source · Research Collaborations
@@ -325,7 +329,11 @@ Built production-ready, responsive UI components and interactive web interfaces 
   </a>
   &nbsp;
   <a href="https://personalised-cancer-treatment-ml.onrender.com">
-    <img src="https://img.shields.io/badge/View%20Portfolio-00C851?style=for-the-badge&logo=render&logoColor=white"/>
+    <img src="https://img.shields.io/badge/View%20Live%20Project-00C851?style=for-the-badge&logo=render&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://manish-portfolio-react-ten.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/View%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
