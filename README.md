@@ -5,7 +5,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=750&height=50&lines=👨‍💻+Software+Engineer+%7C+Full-Stack+%26+ML+Systems;🧬+Clinical+AI+%7C+Precision+Oncology+%7C+MSKCC+Data;🛡️+Cybersecurity+Researcher+%7C+OWASP+Practitioner;⚡+FastAPI+%2B+React+Production+Architectures;🎓+B.E.+Computer+Engineering%2C+SPPU+%2727;🚀+Building+Systems+That+Actually+Matter" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=👨‍💻+Software+Engineer+|+Full-Stack+%26+ML+Systems;🧬+Clinical+AI+|+Precision+Oncology+|+MSKCC+Data;🛡️+Cybersecurity+Researcher+|+OWASP+Practitioner;⚡+FastAPI+%2B+React+Production+Architectures;🎓+B.E.+Computer+Engineering%2C+SPPU+27;🚀+Building+Systems+That+Actually+Matter" alt="Typing SVG" />
 </p>
 
 <!-- SOCIAL BADGES -->
