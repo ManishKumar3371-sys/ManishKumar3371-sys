@@ -1,11 +1,11 @@
 <!-- ANIMATED CAPSULE HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Manish%20Kumar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20ML%20Engineer%20%7C%20Security%20Researcher&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Manish%20Kumar&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20ML%20Engineer%20%7C%20Security%20Researcher&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 </p>
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&height=50&lines=🧬+ML+%26+AI+Engineer+Building+Clinical+Systems;🛡️+Cybersecurity+Researcher+%7C+OWASP+Practitioner;⚡+Full-Stack+Developer+%7C+React+%2B+FastAPI;🎓+B.E.+Computer+Engineering%2C+SPPU+%2727;🚀+Turning+Ideas+Into+Production+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=750&height=50&lines=👨‍💻+Software+Engineer+%7C+Full-Stack+%26+ML+Systems;🧬+Clinical+AI+%7C+Precision+Oncology+%7C+MSKCC+Data;🛡️+Cybersecurity+Researcher+%7C+OWASP+Practitioner;⚡+FastAPI+%2B+React+Production+Architectures;🎓+B.E.+Computer+Engineering%2C+SPPU+%2727;🚀+Building+Systems+That+Actually+Matter" alt="Typing SVG" />
 </p>
 
 <!-- SOCIAL BADGES -->
@@ -13,11 +13,14 @@
   <a href="https://github.com/ManishKumar3371-sys">
     <img src="https://img.shields.io/badge/GitHub-ManishKumar3371--sys-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://www.linkedin.com/in/manish-kumar3371" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Manish%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="mailto:kumarmanish99186161@gmail.com">
     <img src="https://img.shields.io/badge/Email-kumarmanish99186161%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://personalised-cancer-treatment-ml.onrender.com" target="_blank">
-    <img src="https://img.shields.io/badge/Live%20Project-OncoPrecision%20CDRS-00C851?style=for-the-badge&logo=render&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio%20%2F%20Live%20Project-OncoPrecision%20CDRS-00C851?style=for-the-badge&logo=render&logoColor=white" />
   </a>
   <a href="#">
     <img src="https://img.shields.io/badge/Location-Pune%2C%20Maharashtra%20🇮🇳-FF6B35?style=for-the-badge&logo=googlemaps&logoColor=white" />
@@ -26,16 +29,16 @@
 
 <!-- PROFILE VIEWS + FOLLOWERS -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ManishKumar3371-sys&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/ManishKumar3371-sys?style=for-the-badge&color=00d9ff&labelColor=0d1117&label=FOLLOWERS" />
+  <img src="https://komarev.com/ghpvc/?username=ManishKumar3371-sys&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/ManishKumar3371-sys?style=for-the-badge&color=58a6ff&labelColor=0d1117&label=FOLLOWERS" />
   <img src="https://img.shields.io/badge/Open%20To-Internships%20%26%20Collaborations-brightgreen?style=for-the-badge" />
 </p>
 
 ---
 
-<!-- ABOUT ME — ANIMATED WAVE SECTION -->
+<!-- ABOUT ME -->
 
-<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
+<img align="right" width="370" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
 
 ## 👨‍💻 About Me
 
@@ -43,18 +46,20 @@
 class ManishKumar:
     def __init__(self):
         self.name        = "Manish Kumar"
-        self.role        = "Full-Stack Developer & ML Engineer"
+        self.role        = "Software Engineer · ML Engineer · Security Researcher"
         self.university  = "Savitribai Phule Pune University (SPPU)"
         self.degree      = "B.E. Computer Engineering (2023–2027)"
         self.location    = "Pune, Maharashtra, India"
+        self.linkedin    = "linkedin.com/in/manish-kumar3371"
+        self.email       = "kumarmanish99186161@gmail.com"
 
     @property
     def focus_areas(self):
         return [
-            "🧬 ML on Genomic Data (Precision Oncology)",
-            "🛡️  Web Penetration Testing (OWASP)",
-            "⚡ FastAPI + React Full-Stack Systems",
-            "☁️  Cloud-Native Deployments (Render, Vercel)",
+            "🧬 ML on Genomic Data (Precision Oncology · MSKCC)",
+            "🛡️  Web Penetration Testing (OWASP Top 10)",
+            "⚡ FastAPI + React Full-Stack Production Systems",
+            "☁️  Cloud-Native Deployments (Render · Vercel · Docker)",
         ]
 
     @property
@@ -62,7 +67,7 @@ class ManishKumar:
         return "OncoPrecision CDRS — MSKCC 9-Class Mutation Classifier"
 
     def __repr__(self):
-        return "Building production systems that actually matter 🚀"
+        return "Engineering solutions that make a real-world difference 🚀"
 ```
 
 <br clear="right"/>
@@ -91,7 +96,7 @@ class ManishKumar:
 <p align="center">
   <img src="https://img.shields.io/badge/Gradient_Boosting-GBM-FF6B35?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TF--IDF_NLP-Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/MSKCC_Oncology_ML-Clinical_AI-00C851?style=flat-square&logo=dna&logoColor=white" />
+  <img src="https://img.shields.io/badge/MSKCC_Oncology_ML-Clinical_AI-00C851?style=flat-square" />
   <img src="https://img.shields.io/badge/Gemini_AI-API-4285F4?style=flat-square&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/EDA_%26_Data_Drift-ModelWatch-9C27B0?style=flat-square" />
 </p>
@@ -242,7 +247,7 @@ A multi-modal **biometric authentication** voting architecture combining fingerp
 <tr>
 <td>
 
-**🏢 Web Development Intern**  
+**🏢 Software Engineering Intern**  
 **Fusion Loop Solution** · *Dec 2025 – Mar 2026*  
 Full-stack web application development, responsive frontend architecture, REST API integration, and modern production deployment workflows using React, Node.js, and cloud hosting.
 
@@ -262,40 +267,33 @@ Built production-ready, responsive UI components and interactive web interfaces 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ManishKumar3371-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManishKumar3371-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=ffffff" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ManishKumar3371-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=ffffff&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManishKumar3371-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=ffffff" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManishKumar3371-sys&theme=tokyonight&hide_border=true&background=0d1117&ring=00d9ff&fire=ff6b35&currStreakLabel=00d9ff" width="55%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManishKumar3371-sys&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6b35&currStreakLabel=58a6ff" width="55%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManishKumar3371-sys&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ff6b35&area=true&area_color=00d9ff" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManishKumar3371-sys&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ff6b35&area=true&area_color=58a6ff" width="95%" />
 </p>
 
 ---
 
-## 🧠 AI Assistant — Ask Me Anything
-
-> *I've trained a lightweight AI on my project portfolio. Try it in the [OncoPrecision CDRS](https://personalised-cancer-treatment-ml.onrender.com) live system, or in my [Study Buddy AI](https://study-bot-sandy.vercel.app/) — both are live and powered by real ML/Gemini backends.*
+## 🧠 Professional Summary
 
 ```
-📌 Projects I've shipped:         6 live systems (FastAPI · React · Flask · ML · Security)
-📌 ML models deployed:            Gradient Boosting + TF-IDF NLP on MSKCC genomic data
-📌 Security research:             CVSS v3.1 · OWASP Top 10 · JWT · HTTP Header Auditing
-📌 Internship experience:         2 companies (Fusion Loop Solution · Coding Savvy)
-📌 University:                    SPPU B.E. Computer Engineering (2023 – 2027)
-📌 Available for:                 Internships · Open Source · Research Collaborations
+📌 Role:                   Software Engineer · ML Engineer · Security Researcher
+📌 Projects Shipped:       6 live systems — FastAPI · React · Flask · ML · Security
+📌 ML Models Deployed:     Gradient Boosting + TF-IDF NLP on MSKCC genomic data
+📌 Security Research:       CVSS v3.1 · OWASP Top 10 · JWT · HTTP Header Auditing
+📌 Internship Experience:  2 companies — Fusion Loop Solution · Coding Savvy
+📌 University:             SPPU B.E. Computer Engineering (2023 – 2027)
+📌 Contact:                kumarmanish99186161@gmail.com
+📌 LinkedIn:               linkedin.com/in/manish-kumar3371
+📌 Available For:          Internships · Open Source · Research Collaborations
 ```
-
----
-
-## 🌊 Snake Contribution Animation
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ManishKumar3371-sys/ManishKumar3371-sys/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
 
 ---
 
@@ -314,11 +312,23 @@ Built production-ready, responsive UI components and interactive web interfaces 
 
 <!-- ANIMATED CAPSULE FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Let%27s%20Build%20Something%20Extraordinary&fontSize=22&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=130&section=footer&text=Let%27s%20Build%20Something%20Extraordinary&fontSize=22&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
 </p>
 
 <p align="center">
-  <sub>⚡ Crafted with passion by <strong>Manish Kumar</strong> · Savitribai Phule Pune University · <em>Building systems that matter</em></sub>
+  <a href="https://www.linkedin.com/in/manish-kumar3371">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:kumarmanish99186161@gmail.com">
+    <img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://personalised-cancer-treatment-ml.onrender.com">
+    <img src="https://img.shields.io/badge/View%20Portfolio-00C851?style=for-the-badge&logo=render&logoColor=white"/>
+  </a>
 </p>
 
-<!-- SNAKE WORKFLOW NOTE: add .github/workflows/snake.yml to generate snake animation -->
+<p align="center">
+  <sub>⚡ Crafted with passion by <strong>Manish Kumar</strong> · Savitribai Phule Pune University · <em>Engineering solutions that matter</em></sub>
+</p>
