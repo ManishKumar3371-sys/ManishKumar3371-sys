@@ -298,6 +298,21 @@ Built production-ready, responsive UI components and interactive web interfaces 
 
 ---
 
+## ♟️ Play Chess With Me!
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400" alt="Chess Animation" />
+</p>
+
+<p align="center">
+  <b>Challenge me to a game of chess — make your move by opening an issue!</b><br/>
+  <a href="https://github.com/ManishKumar3371-sys/ManishKumar3371-sys/issues/new?title=chess%3A+move+e2e4&body=I+want+to+play+chess%21+My+move%3A+e2+to+e4">
+    <img src="https://img.shields.io/badge/♟️_Play_Chess_With_Me-Move_Now-58A6FF?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
 ## 🧠 Professional Summary
 
 ```
