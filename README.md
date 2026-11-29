@@ -135,6 +135,25 @@ class ManishKumar:
 <tr>
 <td width="50%" valign="top">
 
+### 📊 ModelWatch
+> **ML Model Health & Drift Monitoring Platform**
+
+An automated ML ops monitoring dashboard for detecting **data drift**, validating dataset integrity, and tracking **house price prediction model** accuracy over time — alerts on distribution shift.
+
+**Key Highlights:**
+- 📉 Automated data drift detection & alerts
+- ✅ Dataset integrity validation pipeline
+- 📈 Model accuracy tracking over time
+- 🐍 Pure Python MLOps stack
+
+**Stack:** `Python` `ML` `Data Drift Detection` `Scikit-Learn` `Pandas`
+
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Portfolio-000000?style=for-the-badge&logo=vercel)](https://manish-portfolio-react-ten.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github)](https://github.com/ManishKumar3371-sys/ModelWatch)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🧬 OncoPrecision CDRS
 > **AI-Powered Precision Oncology · Live Clinical System**
 
@@ -154,6 +173,8 @@ A hospital-grade **Molecular Tumor Board** clinical decision support platform th
 [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github)](https://github.com/ManishKumar3371-sys/personalised-cancer-treatment-ml)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🗳️ ElectionScan AI
@@ -173,8 +194,6 @@ An intelligent election transparency tool performing **bilingual OCR** (Hindi De
 [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github)](https://github.com/ManishKumar3371-sys/ElectionScan-AI)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🛡️ SENTINEL-SEC
@@ -194,6 +213,8 @@ A professional-grade web security audit lab built to OWASP standards — feature
 [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github)](https://github.com/ManishKumar3371-sys/web-security-lab)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📚 Study Buddy AI
@@ -213,20 +234,6 @@ A Gemini-powered **AI study companion** for students — context-aware conversat
 [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github)](https://github.com/ManishKumar3371-sys/Study-Bot)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 ModelWatch
-> **ML Model Health & Drift Monitoring Platform**
-
-An automated ML ops monitoring dashboard for detecting **data drift**, validating dataset integrity, and tracking **house price prediction model** accuracy over time — alerts on distribution shift.
-
-**Stack:** `Python` `ML` `Data Drift Detection` `Scikit-Learn` `Pandas`
-
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github)](https://github.com/ManishKumar3371-sys/ModelWatch)
-
-</td>
 <td width="50%" valign="top">
 
 ### 🔐 Biometric E-Voting System
@@ -234,8 +241,15 @@ An automated ML ops monitoring dashboard for detecting **data drift**, validatin
 
 A multi-modal **biometric authentication** voting architecture combining fingerprint + face verification with cryptographic ballot sealing and an immutable audit log — research-grade election security.
 
+**Key Highlights:**
+- 🧬 Fingerprint + Face biometric verification
+- 🔏 Cryptographic ballot sealing
+- 📋 Immutable audit log
+- 🔒 Research-grade election security
+
 **Stack:** `Security Architecture` `Cryptography` `Biometrics` `Python`
 
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Portfolio-000000?style=for-the-badge&logo=vercel)](https://manish-portfolio-react-ten.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github)](https://github.com/ManishKumar3371-sys/biometric-voting-system)
 
 </td>
