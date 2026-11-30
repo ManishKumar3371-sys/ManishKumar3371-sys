@@ -16,8 +16,8 @@
   <a href="https://www.linkedin.com/in/manish-kumar3371" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Manish%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:kumarmanish99186161@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kumarmanish99186161%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:manishpal3371@gmail.com">
+    <img src="https://img.shields.io/badge/Email-manishpal3371%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://manish-portfolio-react-ten.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Portfolio-manish--portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -54,7 +54,7 @@ class ManishKumar:
         self.degree      = "B.E. Computer Engineering (2023–2027)"
         self.location    = "Pune, Maharashtra, India"
         self.linkedin    = "linkedin.com/in/manish-kumar3371"
-        self.email       = "kumarmanish99186161@gmail.com"
+        self.email       = "manishpal3371@gmail.com"
 
     @property
     def focus_areas(self):
@@ -327,7 +327,7 @@ Built production-ready, responsive UI components and interactive web interfaces 
 📌 Internship Experience:  2 companies — Fusion Loop Solution · Coding Savvy
 📌 University:             SPPU B.E. Computer Engineering (2023 – 2027)
 📌 Portfolio:              manish-portfolio-react-ten.vercel.app
-📌 Contact:                kumarmanish99186161@gmail.com
+📌 Contact:                manishpal3371@gmail.com
 📌 LinkedIn:               linkedin.com/in/manish-kumar3371
 📌 Available For:          Internships · Open Source · Research Collaborations
 ```
@@ -357,7 +357,7 @@ Built production-ready, responsive UI components and interactive web interfaces 
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="mailto:kumarmanish99186161@gmail.com">
+  <a href="mailto:manishpal3371@gmail.com">
     <img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   &nbsp;
