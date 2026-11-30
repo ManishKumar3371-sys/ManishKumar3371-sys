@@ -19,6 +19,9 @@
   <a href="mailto:manishpal3371@gmail.com">
     <img src="https://img.shields.io/badge/Email-manishpal3371%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://t.me/manish3371" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-%40manish3371-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
   <a href="https://manish-portfolio-react-ten.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Portfolio-manish--portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
@@ -55,6 +58,7 @@ class ManishKumar:
         self.location    = "Pune, Maharashtra, India"
         self.linkedin    = "linkedin.com/in/manish-kumar3371"
         self.email       = "manishpal3371@gmail.com"
+        self.telegram    = "t.me/manish3371"
 
     @property
     def focus_areas(self):
@@ -328,6 +332,7 @@ Built production-ready, responsive UI components and interactive web interfaces 
 📌 University:             SPPU B.E. Computer Engineering (2023 – 2027)
 📌 Portfolio:              manish-portfolio-react-ten.vercel.app
 📌 Contact:                manishpal3371@gmail.com
+📌 Telegram:               t.me/manish3371
 📌 LinkedIn:               linkedin.com/in/manish-kumar3371
 📌 Available For:          Internships · Open Source · Research Collaborations
 ```
@@ -359,6 +364,10 @@ Built production-ready, responsive UI components and interactive web interfaces 
   &nbsp;
   <a href="mailto:manishpal3371@gmail.com">
     <img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://t.me/manish3371" target="_blank">
+    <img src="https://img.shields.io/badge/Message%20on%20Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
   &nbsp;
   <a href="https://personalised-cancer-treatment-ml.onrender.com">
